@@ -1,13 +1,13 @@
 {
   "name": "AFK Bot",
   "bot-account": {
-    "username": "Slobot00",
+    "username": "Your_Aakuma.beb",
     "password": "",
     "type": "offline"
   },
   "server": {
-    "ip": "slobtest1.aternos.me",
-    "port": 27586,
+    "ip": " KtmGang.aternos.me",
+    "port": 19132,
     "version": "",
     "try-creative": false
   },
@@ -31,9 +31,11 @@
       "repeat": true,
       "repeat-delay": 120,
       "messages": [
-        "I'm a regular player",
-        "Subscribe to Slobos!",
-        "I like to play Minecraft!"
+        "Mero Chak hana aau ",
+        "Babe i want fuck by you!",
+        "PUti chilayo hana na timro lado le!",
+        " Auu bubu nechara  ani chika babeeee",
+        "puti dhukho machek ne lado chai yo"
       ]
     },
     "chat-log": true,
